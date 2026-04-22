@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>青漫文创</title>
+    <style>
+        * {
+            margin: 0 auto;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            background: #f2ebe3;
+            color: #333;
+            padding-bottom: 120px auto;
+        }
+        .top-bar {
+            background: #d9c7a8;
+            color: #333;
+            padding: 12px 16px;
+            text-align: center;
+            font-size: 14px;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            padding: 120px auto ;
+            background: #eee;
+        }
+        .back-btn {
+			position:absolute;
+			left:16px;
+			top:24px;
+            font-size: 16px;
+            color: #666;
+			text-decoration:none;
+        }
+        .logo {
+            margin: 0 auto;
+            height: 200px;
+			display:block;
+        }
+        .img-box {
+            background: #fff;
+            text-align: center;
+            padding: 100px;
+        }
+        .img-box img {
+            /* max-width: 100%; */
+			width:100px;
+            height: 100px;
+            border-radius: 10px;
+        }
+        .content {
+            padding: 20px 15px;
+            background: #fff;
+            margin-top: 10px auto;
+        }
+        .title {
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .info {
+            line-height: 1.7;
+            font-size: 15px;
+            color: #444;
+            margin-bottom: 15px;
+        }
+        .audio-box {
+            margin: 20px 0;
+        }
+        audio {
+            width: 100%;
+        }
+        .view-count {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 20px;
+        }
+        .lang {
+            display: flex;
+            gap: 10px;
+			margin-top:30px;
+        }
+        .lang button {
+            padding: 8px 14px;
+            border: 1px solid #ccc;
+            background: #fff;
+            border-radius: 4px;
+			flex:1;
+			cursor:pointer;
+        }
+        .lang .active {
+            background: #c42e2e;
+            color: #fff;
+            border-color: #c42e2e;
+        }
+		.lang-button:not(.active){
+			background-color:#ddd;
+			color:#333;
+		}
+		.en-content{
+			display:none;
+		}
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <a href="https://www.iduba.com/?f=3rdlnk_msedge" class="back-btn">← 返回</a>
+    <img src="img/1.png "  style="max-width:100%;  display:block;"class="logo" alt="青漫文创logo" >
+</div>
+
+<div class="img-box">
+    <!-- 这里替换成你的图片地址 -->
+    <img src="img/2.jpg" display:block;" alt="文物图片" >
+</div>
+
+<div class="content">
+	<div class="info">
+    <h1 class="title">临川四梦简介</h1>
+        <p>“临川四梦”是明代大戏剧家 汤显祖 四部传奇剧作的合称，因为作者是江西临川（今抚州）人，
+		且四部剧作的关键情节都与“梦”有关，所以得名。汤显祖的“四梦”是一种原本的真实，包含了深邃的思想内涵，以虚幻的纪梦方式，
+		表明鲜明的价值取向。也有一位他的同代人王思任，用“《紫钗记》，侠也；
+		《牡丹亭》，情也；《南柯记》，佛也；《邯郸记》，仙也。” 概括了“四梦”的“立言神旨”。</p>
+		“临川四梦”的四个梦境演绎了纷繁世间事。<br>
+		<h2>《紫钗记》</h2>
+		<p>《紫钗记》取材于唐代传奇《霍小玉传》。万历二十二年（1594）完成。</p>
+		<p>元宵灯夜，霍小玉不慎遗失紫玉钗，被才子李益拾得并归还，二人因此邂逅定情，以钗为盟。李益高中状元后，遭权臣卢太尉从中作梗，
+		夫妻被迫离散数年。小玉含悲守志，
+		悲愤成疾；幸得黄衫客仗义出手，打破僵局，终使这对苦命夫妻破镜重圆，钗合如初。</p>
+		<p> 叹离合聚散，此情终可问天。非是薄倖，实为世路风波。花灯初遇，钗影成双；权奸作梗，咫尺天涯。幸得义士相扶，终不负人间痴情一段。</p>
+		<h2>《牡丹亭》</h2>
+		<p>《牡丹亭》是汤显祖“临川四梦”之首。万历二十六年（1598）完成。
+南宋少女杜丽娘深居闺阁，春日游园，触景生情，梦中与书生柳梦梅相遇相爱。梦醒后相思成疾，伤情而亡，葬于梅花树下，留下自画像。
+三年后，柳梦梅赴京赶考，途经此地，拾得丽娘画像，对画呼唤，与丽娘魂魄相会。
+丽娘魂游阳间，告知柳梦梅掘墓开棺，自己得以起死回生。二人冲破礼教束缚，历经波折终成眷属，上演了一场超越生死的爱情传奇。</p>
+<p>情不知所起，一往而深。生者可以死，死可以生。一场惊梦，唤醒千古痴情；一缕芳魂，
+冲破世俗藩篱。牡丹亭畔，终见有情人终成眷属。</p>
+<h2>《南柯记》</h2>
+<p>《南柯记》取材于唐代李公佐《南柯太守传》。万历二十八年（1600）完成。</p>
+<p>落魄书生淳于棼因酒后失官，流落扬州。一日醉卧槐树下，梦中被使者引入“大槐安国”，被招为驸马，出任南柯太守。
+他为官清正，政绩卓著，享尽荣华富贵二十余年。后因朝中变乱，他被遣送回乡，大梦初醒，方知一切皆是蚁穴中的幻境。
+淳于棼由此看破红尘，遁入空门。
+ 叹功名富贵，不过南柯一梦。半世荣华，原是蚁穴浮沉。梦醒方知万事空，唯有佛法渡迷津。</p>
+<h2>《邯郸记》</h2>
+<p>《邯郸记》取材于黄粱梦典故。万历二十九年（1601）完成。
+落魄书生淳于棼因酒后失官，流落扬州。一日醉卧槐树下，梦中被使者引入“大槐安国”，被招为驸马，出任南柯太守。
+他为官清正，政绩卓著，享尽荣华富贵二十余年。后因朝中变乱，他被遣送回乡，大梦初醒，方知一切皆是蚁穴中的幻境。
+淳于棼由此看破红尘，遁入空门。
+ 叹功名富贵，不过南柯一梦。半世荣华，原是蚁穴浮沉。梦醒方知万事空，唯有佛法渡迷津。</p>
+		<p>“情”和“梦”是贯穿四部作品的主线，从《紫钗记》的“晓窗圆梦”到《牡丹亭》的“游园惊梦”，再到《南柯记》
+		《邯郸记》的“南柯一梦”“黄粱美梦”，全部著作均有关于梦境的构思和描写。“前二梦”（《紫钗记》《牡丹亭》）
+		主要歌颂发于本心的“美好之情”和对自由爱情的追求；而“后二梦”
+		（《南柯记》《邯郸记》）则转向对官场黑暗、人性贪婪等“恶情”的批判与反思。</p>
+		<p>“临川四梦”是中国戏曲作品的巅峰之作，汲取了元曲精华，结合历代传奇、小说，成就了中国戏曲史的高峰，
+		其“至情”思想深刻影响了后世文学创作，也被视为世界戏剧艺术珍品。</p>
+    
+
+    <div class="audio-box">
+        <!-- 这里替换成你的音频 -->
+        <audio controls src="audio/qq.aac">
+    </div>
+	</div>
+   <!-- 英文内容 -->
+        <div class="en-content">
+            <h1 class="title">Introduction to The Four Dreams of Linchuan</h1>
+			
+			<p>"The Four Dreams of Linchuan" is the collective name for four legendary operas by the great Ming-dynasty 
+			dramatist Tang Xianzu. It gets this title because the author was a native of Linchuan, Jiangxi (now Fuzhou), 
+			and the key plots of all four works are connected with "dreams". Tang Xianzu’s "Four Dreams" present an inherent
+			 truth, contain profound ideological connotations, and express a distinct value orientation through the illusory 
+			 device of depicting dreams.His contemporary Wang Siwei summarized the core purpose of the "Four Dreams" as: 
+			 "The Purple Hairpin is about chivalry; The Peony Pavilion is about love; 
+			The Southern Branch is about Buddhism; The Handan Dream is about immortality."</p>
+			The four dream narratives in "The Four Dreams of Linchuan" portray the complexities of the mortal world.<br>
+			<h2>The Purple Hairpin</h2>
+			<p>Adapted from the Tang dynasty tale The Story of Huo Xiaoyu. Completed in the 22nd year of the Wanli reign (1594).</p>
+			<p>On the night of the Lantern Festival, Huo Xiaoyu loses her purple jade hairpin, which is found and returned by the scholar Li Yi. The two meet by chance, fall in love, and pledge their devotion with the hairpin as a token. After Li Yi tops the imperial examination, the powerful Minister Lu schemes against them, forcing the couple apart for years. Grief-stricken, Huo Xiaoyu remains steadfast in her love and falls ill from sorrow. Fortunately, the chivalrous Yellow-Robed Guest steps in to break the deadlock, finally reuniting the fated couple, their love mended as if the hairpin were whole again.
+			</p>
+			<p>What a tale of separation and reunion! Such love could move heaven itself. It was not his faithlessness, but the cruelties of the world that kept them apart. A chance meeting by the lanterns, two hearts bound by a hairpin; then torn asunder by the powerful, separated even while living. Thanks to the hero’s help, their love prevails, and this profound human devotion is not betrayed. 
+			</p>
+			<h2>The Peony Pavilion</h2>
+			<p>The Peony Pavilion is the foremost work among Tang Xianzu’s Four Dreams of Linchuan. It was completed in the 26th year of the Wanli reign (1598).
+			</p>
+			<p>Du Liniang, a young maiden in the Southern Song Dynasty, lived confined to her chamber. One spring day, she wandered in the garden and was moved by the scenery. In her dream, she met the scholar Liu Mengmei and fell deeply in love with him. Heartbroken after waking, she wasted away from longing and died, then was buried under a plum tree, leaving behind her self-portrait.Three years later, Liu Mengmei passed by on his way to the capital for the imperial examination. He found Du Liniang’s portrait and called out to her, summoning her spirit. Du Liniang’s ghost appeared in the mortal world and told Liu Mengmei to open her tomb. With his help, she returned to life.Breaking the constraints of feudal ethics, the two overcame numerous hardships and finally married, creating a legendary love that transcended life and death.
+			</p>
+			<p>Love arises unknown, yet grows ever deeper.The living may die for love, and the dead may live again.One startling dream awakens eternal devotion;one gentle soul breaks through worldly barriers.By the Peony Pavilion, lovers are finally united. 
+			</p>
+			<h2>The Southern Branch</h2>
+			<p>The Southern Branch is adapted from The Governor of Nanke by Li Gongzuo of the Tang Dynasty.
+			 It was completed in the 28th
+			 year of the Wanli reign (1600).</p>
+			 <p>Chunyu Fen, an unsuccessful scholar, lost his official post after drinking and wandered in Yangzhou. One day, he fell asleep drunk under a pagoda tree. In his dream, messengers led him to the "Great Pagoda Tree Kingdom", where he became a royal son-in-law and was appointed governor of Nanke. He ruled with integrity and achieved remarkable governance, enjoying wealth and glory for more than twenty years. Later, amid political turmoil in the court, he was sent back to his hometown. Waking from his dream, he realized all had been an illusion in an anthill. Chunyu Fen then renounced worldly vanities and turned to Buddhism.
+Fame and wealth are but a dream under the southern branch.Half a lifetime of glory was merely drifting in an ant’s nest.Only when waking does one know all is empty;Buddha’s wisdom alone guides one from confusion. 
+</p>
+<h2>The Handan Dream</h2>
+<p>The Handan Dream is adapted from the legend of the Millet Dream. It was completed in the 29th year of the Wanli reign (1601).
+</p>
+<p> Chunyu Fen, an unsuccessful scholar, lost his official post after drinking and wandered in Yangzhou. One day, he fell asleep drunk under a pagoda tree. In his dream, messengers led him to the “Great Pagoda Tree Kingdom”, where he married the princess and became the Governor of Nanke. He governed with integrity and achieved outstanding accomplishments, enjoying wealth and rank for more than twenty years. Later, amid political upheaval, he was sent back to his hometown. Waking up, he realized all had been nothing but an illusion in an anthill. From then on, Chunyu Fen saw through the vanities of the world and turned to Buddhism.
+</p>
+<p>Fame and fortune are but a dream under the southern branch.Half a lifetime of glory was merely a fleeting illusion in an ant’s nest.Only upon waking does one know all is empty;only the Buddha’s way can lead one out of confusion.
+</p>
+			 <p>"Love" and "dreams" are the central threads running through all four works. From the "dream fulfillment at
+			  dawn" in The Purple Hairpin and "shocked by a dream in the garden" in The Peony Pavilion to the "dream under 
+			  the southern branch" and "golden millet dream" in the latter two plays, dreams feature prominently in every
+			   piece.The first two dreams (The Purple Hairpin, The Peony Pavilion) mainly celebrate sincere, innate love and
+				the pursuit of free love. The latter two (The Southern Branch, The Handan Dream) shift to criticizing and 
+				reflecting on the darkness of officialdom, human greed, 
+			 and distorted desires.</p>
+			 <p>A pinnacle of Chinese opera, "The Four Dreams of Linchuan" absorbs the essence of Yuan opera and integrates 
+			 elements from classical legends and novels, marking a peak in the history of Chinese theatre. Its philosophy of 
+			 "supreme love" has deeply influenced later literary creation and earned its status as a treasure of world theatrical art.
+			 </p>
+			 
+            <div class="audio-player">
+               <audio controls src="audio/cc.mp3">
+            </div>
+        </div>
+  </div>
+	
+	<div class="lang">
+	    <button class="active" id="zhBtn">中文</button>
+	    <button   id="enBtn">English</button>
+	</div>
+
+    <script>
+        // 获取元素
+        const info= document.querySelector('.info');
+        const enContent = document.querySelector('.en-content');
+        const zhBtn = document.getElementById('zhBtn');
+        const enBtn = document.getElementById('enBtn');
+
+        // 切换到中文
+        zhBtn.addEventListener('click', function() {
+           info.style.display = 'block';
+            enContent.style.display = 'none';
+            zhBtn.classList.add('active');
+            enBtn.classList.remove('active');
+        });
+
+        // 切换到英文
+        enBtn.addEventListener('click', function() {
+           info.style.display = 'none';
+            enContent.style.display = 'block';
+            zhBtn.classList.remove('active');
+            enBtn.classList.add('active');
+        });
+    </script>
+
+   <!-- <p class="view-count">阅读次数：558次</p> -->
+</div>
+
+</body>
+</html>
